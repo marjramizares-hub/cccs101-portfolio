@@ -165,6 +165,42 @@ body {
     text-decoration: underline;
 }
 
+/*CSS style for buttons*/
+.btn-index{
+    background-color: #1e3a8a;
+    color: #ffffff;
+    text-decoration: none;
+    text-align: center;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 10px;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+    display: block;
+    width: 100%;
+    margin-top: auto;
+    padding: 12px 28px;
+    box-sizing: border-box;
+    text-align: center;
+}
+.btn-index a{
+    text-decoration: none;
+    color: #fffafa;
+     font-weight: 600;
+     font-size: 15px;
+}
+
+.btn-index:hover {
+    background-color: #3b5bb5;
+    transform: translateY(-2px);
+}
+
+.btn-index:focus-visible {
+    outline: 3px solid var(--color-primary-hover);
+    outline-offset: 4px;
+}
+/* end of CSS style for button section*/
+
 /* 6. Section Headings and Project Page Sections (targets of the #anchor links on the home page) */
 .project-group {
     margin-bottom: 2.5rem;
