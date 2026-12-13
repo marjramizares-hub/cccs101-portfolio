@@ -54,7 +54,7 @@ body {
     align-items: center;
     padding: 1.25rem 2rem;
     border-bottom: 1px solid var(--color-border);
-     background: linear-gradient(135deg, #14285c 0%, #1d3c8a 55%, #284b9e 100%);
+    background: linear-gradient(135deg, #14285c 0%, #1d3c8a 55%, #284b9e 100%);
     color: #ffffff;
 }
 
@@ -186,8 +186,8 @@ body {
 
 /* 7. Semantic Footer */
 .site-footer {
-    background-color: var(--color-dark);
-    color: #94a3b8;
+     background: linear-gradient(135deg, #14285c 0%, #1d3c8a 55%, #284b9e 100%);
+    color: #ffffff;
     text-align: center;
     padding: 2rem 1.5rem;
     font-size: 0.875rem;
@@ -401,14 +401,6 @@ thead th {
 
 
 /* Contact Form style */
-.contact-section {
-  width: 100%;
-  max-width: 40rem;
-  margin-left: auto;
-  margin-right: auto;
-  padding: 5rem 3rem;
-  background-color: rgb(255, 255, 255);
-}
 
 .contact-intro > * + * {
   margin-top: 1rem;
