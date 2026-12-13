@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | My E-Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<!-- ===== Lesson code ends here ===== -->
+
+<header class="site-header">
+    <div class="logo">
+        <a href="index.html">My E-Portfolio</a>
+    </div>
+<!-- ===== Lesson code starts here ===== -->
+<nav class="main-nav" aria-label="Main Navigation">
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+        <li><a href="domains.html" >Domains</a></li>
+        <li><a href="reflections.html">Reflections</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+<!-- ===== Lesson code ends here ===== -->
+</header>
+
+<!-- ===== Lesson code starts here ===== -->
+<main id="main-content" class="container">
+<!-- ===== Lesson code ends here ===== -->
+    <section class="hero-section">
+        <h1>The Artifact Gallery</h1>
+        <p class="subtitle">Collection of my academic activities and outputs that showcase my learning experiences.</p>
+    </section>
+
+    <section class="project-group">
+        <h2>Computational-Thinking</h2>
+        <div class="cards-grid">
+<!-- ===== Lesson code starts here ===== -->
+<article class="card">
+    <h3>Water Tariff Billing System Flowchart</h3>
+    <p class="artifact-meta">Learning Task 2 | Flowchart | Skills: sequence, input and output</p>
+    <figure>
+        <img src="assets/images/lt2-flowchart.png" alt="Flowchart that starts, inputs hours and rate, computes gross pay as hours times rate, subtracts deductions to get net pay, displays net pay, and ends" width="200" height="300">
+        <figcaption>Billing System flowchart drawn with ISO symbols.</figcaption>
+    </figure>
+    <p><strong>What I did:</strong> I created a flowchart for water tariff billing system using standard flowchart sysmbols. I organized the steps
+    to show how the required is entered, processed, and used to calculate the billing amount.</p>
+    <p><strong>What I learned:</strong>I learned how to organized a process using flowcharts and 
+        how the symbols represent a different step. I also realized how important is the following the correct
+    sequence because that is the way the process to work properly. </p>
+</article>
+
+<article class="card">
+    <h3> Bicol River Telemetered Flood Alert & Siren Escalation Algorithm</h3>
+    <p class="artifact-meta">Learning Task 2 | Pseudocode | Skills: selection, decomposition</p>
+    <pre><code>ALGORITHM MonitorBicolRiver
+BEGIN
+    SET hour &lt;- 1
+    SET total_level &lt;- 0.0
+    SET peak_waterlevel &lt;- 0.0
+    SET critical_hours &lt;- 0
+    SET previous_level &lt;- 0.0
+
+    WHILE hour &lt;= 12 DO
+
+        PROMPT "Current water level:"
+        INPUT water_level
+
+        SET total_level &lt;- total_level + water_level
+    
+        IF water_level > peak_waterlevel THEN
+            SET peak_waterlevel &lt;- water_level
+        ENDIF
+      
+        IF water_level &lt;= 3.0 THEN
+            DISPLAY "STATUS: NORMAL (Green Light)"
+        
+        ELSE IF water_level &lt; 5.0 THEN
+            DISPLAY "STATUS: ALERT (Yellow Light)"
+            
+            IF hour == 1 THEN
+                DISPLAY "Hourly Rise Rate: NO PREVIOUS READING"
+            ELSE
+                SET rise_rate &lt;- water_level - previous_level
+                DISPLAY "Hourly Rise Rate:", rise_rate
+                 DISPLAY "Rise rate logged"
+            ENDIF
+       
+        ELSE IF water_level &lt; 7.0 THEN
+            DISPLAY "STATUS: PRE-EVACUATION (Orange Light)"
+            DISPLAY "Pulsed warning siren activated."
+        ELSE
+            DISPLAY "STATUS: CRITICAL EVACUATION (Red Light)"
+            DISPLAY "Continuous siren activated."
+            DISPLAY "SMS emergency broadcast sent to disaster coordinators."
+      
+            SET critical_hours &lt;- critical_hours + 1
+        ENDIF
+        
+        SET previous_level &lt;- water_level
+        SET hour &lt;- hour + 1
+    ENDWHILE
+ 
+    SET average_level &lt;- total_level / 12
+
+    DISPLAY "------- BICOL RIVER WATER LEVEL REPORT -------"
+    DISPLAY "Peak Water Level:", peak_waterlevel
+    DISPLAY "Average Water Level:", average_level
+    DISPLAY "Total Hours in Critical Status:", critical_hours
+END</code></pre>
+    <p><strong>What I did:</strong> I created a pseudocode for a flood alert system that monitors the Bicol River's water level for 12 hours.
+         I used conditions to determine the alert level and display the appropriate warnings based on the water level.</p>
+    <p><strong>What I learned:</strong> Learned how to use the loops, conditions, and variables when creating an algorithm. 
+    Af first, the instructions are challenging because of lack of knowlegde of how to use those. But as i continue to learn, 
+     I gradually understood how each part works together to make the system function.</p>
+</article>
+<!-- ===== Lesson code ends here ===== -->
+        </div>
+    </section>
+
+    <section class="project-group">
+        <h2>Systems & CLI</h2>
+<!-- ===== Lesson code starts here ===== -->
+ <div class="cards-grid">
+<article class="card">
+    <h3>Generational Hardware Breakdown</h3>
+    <p class="artifact-meta">Learning Task 1 | Table of Computer History</p>
+     <figure>
+        <img src="assets/images/lt1-tableofhistory.png" alt="Flowchart that starts, inputs hours and rate, computes gross pay as hours times rate, subtracts deductions to get net pay, displays net pay, and ends" width="450" height="300">
+        <figcaption>Table showing the different generations of computer hardware and their developments.</figcaption>
+    </figure>
+      <p><strong>What I did:</strong> I created a table showing the different generations of computer hardware. 
+        I gathered and organized information about how computers developed and changed throughout the years.</p>
+    <p><strong>What I learned:</strong> I learned how computers started from their early forms and how they gradually developed into the computers we use today. 
+        I also understood how each generation brought changes and improvements that made computers smaller, faster, and more efficient.</p>
+</article>
+<article class="card">
+    <h3>Data Representation</h3>
+    <p class="artifact-meta">Learning Task 2 | Variable Dictionary & Data Types | Data Representation </p>
+     <figure>
+        <img src="assets/images/lt2-vdictionary.png" alt="Flowchart that starts, inputs hours and rate, computes gross pay as hours times rate, subtracts deductions to get net pay, displays net pay, and ends" width="4200" height="300">
+        <figcaption>Variable Dictionary: Representing Municipal Water Tariff Data Using FLOAT and BOOLEAN Types.</figcaption>
+    </figure>
+    <p><strong>What I did:</strong> I created a variable dictionary for the Municipal Water Tariff activity. 
+        I listed the variables needed in the system and identified their corresponding data types, such as FLOAT and BOOLEAN.</p>
+    <p><strong>What I learned:</strong> Learned that variables have different data types depending on the information they store. 
+            While doing this activity, I gained new knowledge and understood why choosing the correct data type is important when creating a program. </p>
+</article>
+</div>
+<!-- ===== Lesson code ends here ===== -->
+    </section>
+
+    <section class="project-group">
+        <h2>Networking-Security</h2>
+        <!-- ===== Lesson code starts here ===== -->
+         <div><div class="cards-grid">
+        <article class="card">
+            <h3>Network Connection, Smart Sensors, and Hardware Control in the Bicol River Flood Alert System</h3>
+            <p class="artifact-meta">Learning Task 2 | Annotation | Networking and Hardware Devices</p>
+            <figure>
+                 <img src="assets/images/lt2-annotation.png" alt="Flowchart that starts, inputs hours and rate, computes gross pay as hours times rate, subtracts deductions to get net pay, displays net pay, and ends" width="500" height="300">
+        <figcaption>Bicol Bicol River Flood Alert System: Sensor Data Transmission and Hardware Control</figcaption>
+            </figure>
+            <p><strong>What I did:</strong> I explained how the flood alert system uses sensors to collect water-level readings and send the information to a monitoring system. 
+                I also described how the system can activate warning devices, such as sirens and warning lights,
+                 when the water reaches a dangerous level.</p>
+    <p><strong>What I learned:</strong> I learned how sensors collect information and how it is sent to a monitoring system. 
+        I also understood how software instructions can control physical devices and help warn people during emergencies.</p>
+        </article>
+        <article class="card">
+            <h3>Cybersecurity and Data Protection in the Bicol River Flood Alert System</h3>
+            <p class="artifact-meta">Learning Task 2 | Annotation | Cybersecurity</p>
+            <figure>
+                 <img src="assets/images/lt2-cybers.png" width="500" height="300">
+        <figcaption>Bicol River Flood Alert System: Data Protection and Reliable Communication</figcaption>
+            </figure>
+            <p><strong>What I did:</strong> I explained why the data used in the flood alert system needs to be protected from tampering and transmission problems. 
+                I connected these ideas to the importance of cybersecurity in systems used for public safety.</p>
+    <p><strong>What I learned:</strong> I learned that protecting information is important, especially when a system is used to warn people about possible dangers. 
+        I also realized that reliable communication helps prevent false alarms and delays in sending important warnings.</p>
+        </article>
+       
+        <!-- ===== Lesson code ends here ===== -->
+            <!-- ===== Lesson code starts here ===== -->
+
+        <!-- ===== Lesson code ends here ===== -->
+
+<!-- ===== Lesson code ends here ===== -->
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
+    <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
+</footer>
+</body>
+</html>
